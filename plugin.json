@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "geronimo.deepseek-web",
+	"version": "0.1.0",
+	"title": "DeepSeek Web",
+	"description": "Lets agents search the web and read web pages, through DeepSeek's API."
+}
